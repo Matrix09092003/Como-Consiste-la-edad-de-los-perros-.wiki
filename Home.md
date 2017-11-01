@@ -1,0 +1,5 @@
+Welcome to the Como-Consiste-la-edad-de-los-perros- wiki!
+Muchos nos preguntamos ¿como funciona la edad de los perros?
+tradicionalmente, siempre se ha creído que la fórmula para calcular la edad en “años humanos” de un perro era multiplicando su edad por siete. En realidad, es algo más complicado que eso, y es muy bueno que lo sepas para entender las necesidades en las distintas etapas de la vida de tu perro.
+
+No se trata del único concepto erróneo en esta regla. El proceso de maduración y envejecimiento de un ser humano es muy diferente al de los perros, por lo que intentar asimilar ambos procesos es erróneo. Un perro suele ser fértil sexualmente después del primer año de vida, pero un humano no lo es a los siete años; estos animales se desarrollan mucho más rápidamente durante los dos primeros años, a diferencia del hombre, que no alcanza su madurez física hasta mucho después.
